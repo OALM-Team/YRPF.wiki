@@ -19,3 +19,6 @@ After that make a **/dhouse** for debug the house and check all doors in the are
 You will see a white line that show you the diagonal.
 
 ![House_1](https://i.gyazo.com/8b77c610096b8353c5d710b399bfe3c7.jpg)
+
+If it's good, make a **/chouse** this will create the house in the database.
+You can after make **/houseprops <price> <houseName>** near the house to set the price and the name of it :)
