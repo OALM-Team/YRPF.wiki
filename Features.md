@@ -21,5 +21,6 @@ Here is the list of all features available now on the Framework:
 - Job vehicle rental
 - Backpack
 - Mask
+- Cash shop with Tebex
 
 And a light saber, lol
