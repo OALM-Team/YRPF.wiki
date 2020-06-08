@@ -1,6 +1,7 @@
 YRPF provide a API for Tebex (https://www.tebex.io/)  
 The API allow you to monetize your server with item packages.  
-_(Only "item" is supported for now)_
+_(Only "item" is supported for now)_  
+Demo: https://www.youtube.com/watch?v=WrFiwIkwGrA
 
 ## Create your Tebex Account
 Go to https://server.tebex.io/register and create your account  
