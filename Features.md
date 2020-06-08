@@ -19,5 +19,7 @@ Here is the list of all features available now on the Framework:
 - Weapons
 - Job tools
 - Job vehicle rental
+- Backpack
+- Mask
 
 And a light saber, lol
