@@ -2,7 +2,7 @@
 
 You can customize your welcome screen for your server.  
 **/!\ Before doing anything you need to have the YRPF-Client installed on your server** : https://github.com/OALM-Team/YRPF-Client  
-You need to able to compile the client too (read the Readme.md of the YRPF-Client.
+You need to able to compile the client too (read the Readme.md of the YRPF-Client)
 
 ## Software
 You can use Visual Studio Code for edit the file
