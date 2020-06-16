@@ -16,5 +16,8 @@ Here you can modify the descriptions, informations and the name of your server.
 For editing the style of the page, you can check in the styles folder in the file welcomescreen.scss  
 Also if you want to customize the colors of the YRPF Client you can at the top of the file index.scss
 
+## Change the music
+The only thing you need to doo is the change the file music_1.mp3 in the sounds folder
+
 ## Compile
 You need to re-compile the YRPF-Client so follow the readme on the YRPF-Client repository
