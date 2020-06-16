@@ -22,5 +22,8 @@ Here is the list of all features available now on the Framework:
 - Backpack
 - Mask
 - Cash shop with Tebex
+- Phone Call
+- Time system
+- Welcome screen
 
 And a light saber, lol
