@@ -66,3 +66,6 @@ _Set price and the name for the house_
 
 **/givehousekey** <playerId>  
 _Give to the players all perms for builds and open doors for the house_
+
+**/settime** <hour>  
+_Set the current time of the day (based on 24 hours)_
