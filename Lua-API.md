@@ -11,3 +11,7 @@ Get the player account :
 ```lua
 local account = yrpf.GetAccount(player)
 ```
+Add ambiant sound :  
+```lua
+yrpf.AddAmbiantSound(name, fileName, x,y,z, radius, volume)
+```
