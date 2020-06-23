@@ -11,7 +11,7 @@ Get the player account :
 ```lua
 local account = yrpf.GetAccount(player)
 ```
-Add ambiant sound :  
+Add ambiant sound **(You need to place the sound in packages/yrpf/sounds and in the package.json)** :  
 ```lua
 yrpf.AddAmbiantSound(name, fileName, x,y,z, radius, volume)
 ```
