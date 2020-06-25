@@ -14,4 +14,8 @@ local account = yrpf.GetAccount(player)
 Add ambiant sound **(You need to place the sound in packages/yrpf/sounds and in the package.json)** :  
 ```lua
 yrpf.AddAmbiantSound(name, fileName, x,y,z, radius, volume)
-```
+```  
+Send Toast (Type available: info, success, warn, error, default) : 
+```lua
+yrpf.SendToast(player, type, text)
+```  
