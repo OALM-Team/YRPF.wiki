@@ -19,3 +19,11 @@ Send Toast (Type available: info, success, warn, error, default) :
 ```lua
 yrpf.SendToast(player, type, text)
 ```  
+Add item in the inventory of the player
+```lua
+yrpf.AddItem(player, itemId, quantity)
+```  
+Add a restricted zone for a job
+```lua
+yrpf.AddRestrictedZone(jobId, sx, sy, sz, ex, ey, ez)
+```  
