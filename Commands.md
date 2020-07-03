@@ -72,3 +72,6 @@ _Set the current time of the day (based on 24 hours)_
 
 **/getid** {partialname}  
 _Find the player id by a partial name_
+
+**/setcommandlevel** {player} {level}  
+_Set the admin command level for a player_
