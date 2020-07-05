@@ -76,11 +76,11 @@ _Find the player id by a partial name_
 **/setcommandlevel** {player} {level}  
 _Set the admin command level for a player_
 
-**/regenphone** {player}
+**/regenphone** {player}  
 _Regen the phone number for a player_
 
-**/requestcreation** {player}
+**/requestcreation** {player}  
 _Request the character creation for a player_
 
-**/invis**
+**/invis**  
 _Toogle the invisibility_
