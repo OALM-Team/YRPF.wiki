@@ -57,6 +57,27 @@ yrpf.AddI18nKey("fr", "item.name.100001", "Vodka")
 yrpf.AddI18nKey("fr", "ui.item.desc_100001", "A la votre camarade !")
 ``` 
 
+Use item event : 
+```lua
+AddEvent("YRPF:ItemAPI:OnUse", function(player, templateId, itemId)
+
+end)
+``` 
+Example :  
+```lua
+AddEvent("YRPF:ItemAPI:OnUse", function(player, templateId, itemId)
+    -- Vodka
+    if templateId == 100001 or templateId == 100002 or templateId == 100003 then
+        Delay(500, function()
+            if GetPlayerArmor(player) < 15 then
+                SetPlayerArmor(player, 15)
+            end
+            CallRemoteEvent(player, "YRPF:Alcohol:DrugsConsumeAlcohol",4)
+        end)
+    end
+end)
+``` 
+
 ## Generic Menu
 Create a new generic menu  
 ```lua
