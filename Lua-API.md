@@ -16,10 +16,6 @@ Send Toast (Type available: info, success, warn, error, default) :
 ```lua
 yrpf.SendToast(player, type, text)
 ```  
-Add item in the inventory of the player
-```lua
-yrpf.AddItem(player, itemId, quantity)
-```  
 
 ## Sounds
 Add ambiant sound **(You need to place the sound in packages/yrpf/sounds and in the package.json)** :  
@@ -56,6 +52,16 @@ yrpf.CreateItemTemplate(100001, "Vodka", "A la votre camarade !", 1, "yrpf_alcoh
 yrpf.AddI18nKey("fr", "item.name.100001", "Vodka")
 yrpf.AddI18nKey("fr", "ui.item.desc_100001", "A la votre camarade !")
 ``` 
+
+Remove item from the inventory of the player
+```lua
+yrpf.RemoveItem(player, itemId, quantity)
+```  
+
+Get item quantity from the inventory of the player
+```lua
+yrpf.GetItemQuantity(player, itemId)
+```  
 
 Use item event : 
 ```lua
@@ -129,4 +135,10 @@ local id = yrpf.AddMapMarker("furnace", "icon_furnace", 0, 0)
 Delay(10000, function()
     yrpf.RemoveMapMarker(id)
 end)
+``` 
+
+## Job
+Check if the player is whitelisted for a job
+```lua
+yrpf.IsJobWhitelisted(player, jobid)
 ``` 
