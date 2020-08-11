@@ -142,3 +142,9 @@ Check if the player is whitelisted for a job
 ```lua
 yrpf.IsJobWhitelisted(player, jobid)
 ``` 
+
+## Vehicle
+Set the chest size for a vehicle model
+```lua
+yrpf.SetVehicleItemChestSize(modelId, size)
+``` 
