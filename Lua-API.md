@@ -147,6 +147,25 @@ Check if the player is whitelisted for a job
 yrpf.IsJobWhitelisted(player, jobid)
 ``` 
 
+Delete a wearable object
+```lua
+yrpf.DeleteWearableObject(uuid)
+``` 
+
+On wear a wearable object
+```lua
+AddEvent("YRPF:JobAPI:OnWearWearableWorldObject", function(player, modelId, uuid, x, y, z)
+
+end)
+``` 
+
+On drop a wearable object
+```lua
+AddEvent("YRPF:JobAPI:OnDropWearableWorldObject", function(player, modelId, uuid, x, y, z)
+
+end)
+``` 
+
 ## Vehicle
 Set the chest size for a vehicle model
 ```lua
