@@ -52,6 +52,10 @@ yrpf.CreateItemTemplate(100001, "Vodka", "A la votre camarade !", 1, "yrpf_alcoh
 yrpf.AddI18nKey("fr", "item.name.100001", "Vodka")
 yrpf.AddI18nKey("fr", "ui.item.desc_100001", "A la votre camarade !")
 ``` 
+Add item into the inventory of the player
+```lua
+yrpf.AddItem(player, itemId, quantity)
+```  
 
 Remove item from the inventory of the player
 ```lua
