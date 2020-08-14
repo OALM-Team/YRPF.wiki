@@ -147,9 +147,24 @@ Check if the player is whitelisted for a job
 yrpf.IsJobWhitelisted(player, jobid)
 ``` 
 
+Spawn a wearable object
+```lua
+yrpf.SpawnWearableObject(modelId, animation, x, y, z, wx, wy, wz,
+                                    wrx, wry, wrz, wsx, wsy, wsz, attachSocket)
+
+Example:
+local x,y,z = GetPlayerLocation(player)
+local uuid = yrpf.SpawnWearableObject(514, "CARRY_IDLE", x, y, z, -40, 35, 0, -90, 0, 0, 1, 1, 1, "hand_r")
+``` 
+
 Delete a wearable object
 ```lua
 yrpf.DeleteWearableObject(uuid)
+``` 
+
+Add job experience (for job check the yrpf folder you will see <JOBNAME>.json files in uppercase, you can use your custom job id too
+```lua
+yrpf.AddJobExp(player, job, exp)
 ``` 
 
 On wear a wearable object
@@ -170,4 +185,14 @@ end)
 Set the chest size for a vehicle model
 ```lua
 yrpf.SetVehicleItemChestSize(modelId, size)
+``` 
+
+Create new layout instance for the trunk
+```lua
+yrpf.CreateVehicleStoreLayout(vehicleModelId)
+``` 
+
+Add a placement for a wearable object (identified by the modelId)
+```lua
+yrpf.AddVehicleStoreLayoutItemPlacement(vehicleModelId, modelId, index, x, y, z, rx, ry, rz, sx, sy, sz)
 ``` 
