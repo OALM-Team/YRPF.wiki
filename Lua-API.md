@@ -196,3 +196,9 @@ Add a placement for a wearable object (identified by the modelId)
 ```lua
 yrpf.AddVehicleStoreLayoutItemPlacement(vehicleModelId, modelId, index, x, y, z, rx, ry, rz, sx, sy, sz)
 ``` 
+
+## Player
+Add/remove bank money (amount can be negative)
+```lua
+yrpf.AddBankMoney(player, amount)
+``` 
