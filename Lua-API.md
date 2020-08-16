@@ -181,6 +181,13 @@ AddEvent("YRPF:JobAPI:OnDropWearableWorldObject", function(player, modelId, uuid
 end)
 ``` 
 
+On vehicle rental event : 
+```lua
+AddEvent("YRPF:JobAPI:OnVehicleRental", function(player, jobId, vehicleModelId, vehicleId)
+
+end)
+``` 
+
 ## Vehicle
 Set the chest size for a vehicle model
 ```lua
