@@ -104,6 +104,16 @@ Show the menu
 yrpf.ShowMenu(menuId)
 ``` 
 
+Set the menu image
+```lua
+yrpf.SetMenuImage(menuId, imageUrl)
+``` 
+
+Close the menu
+```lua
+yrpf.CloseMenu(player)
+``` 
+
 Example :  
 ```lua
 local yrpf = ImportPackage("yrpf")
