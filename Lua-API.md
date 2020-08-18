@@ -219,3 +219,29 @@ Add/remove bank money (amount can be negative)
 ```lua
 yrpf.AddBankMoney(player, amount)
 ``` 
+
+## Inventory
+Create a new chest
+```lua
+local chestId = yrpf.CreateChest(weight)
+``` 
+
+Open the chest for the player
+```lua
+yrpf.OpenChest(player, chestId)
+``` 
+
+Add a new item in the chest
+```lua
+yrpf.AddChestItem(chestId, templateId, amount)
+``` 
+
+Remove a item in the chest
+```lua
+yrpf.RemoveChestItem(chestId, templateId, amount)
+``` 
+
+Get all items in the chest
+```lua
+local items = yrpf.GetChestItems(chestId)
+``` 
