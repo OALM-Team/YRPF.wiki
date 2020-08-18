@@ -107,7 +107,14 @@ yrpf.ShowMenu(menuId)
 Set the menu image
 ```lua
 yrpf.SetMenuImage(menuId, imageUrl)
+
+Example: 
+    local menuId = yrpf.CreateMenu(player)
+    yrpf.AddMenuItem(menuId, "Test Menu", "window.CallEvent(\"RemoteCallInterface\", \"PolicePlus:CheckPlate\");")
+    yrpf.SetMenuImage(menuId, "oalm/test1.png")
+    yrpf.ShowMenu(menuId)
 ``` 
+Image sample : https://i.imgur.com/ynAj71j.png
 
 Close the menu
 ```lua
