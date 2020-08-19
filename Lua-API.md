@@ -27,6 +27,14 @@ yrpf.AddAmbiantSound(name, fileName, x,y,z, radius, volume)
 Add a restricted zone for a job
 ```lua
 yrpf.AddRestrictedZone(jobId, sx, sy, sz, ex, ey, ez)
+``` 
+
+Add a image resource
+```lua
+yrpf.AddImageResource(group, key, value)
+Example:
+yrpf.AddImageResource("worlditems", "605", "oalm/assets/605.png")
+yrpf.AddImageResource("job", "icon_bottlemaker", "oalm/test1.png")
 ```  
 
 ## I18n
