@@ -37,6 +37,18 @@ yrpf.AddImageResource("worlditems", "605", "oalm/assets/605.png")
 yrpf.AddImageResource("job", "icon_bottlemaker", "oalm/test1.png")
 ```  
 
+Create a particle emitter
+```lua
+local particle = yrpf.CreateParticle(x, y, z, sx, sy, sz, radius, particle)
+-- Ask to Talos the enumeration of particles i didnt have it too
+``` 
+
+Destroy a particle emitter
+```lua
+yrpf.DestroyParticle(particle)
+``` 
+
+
 ## I18n
 Register a new key server/client side
 ```lua
