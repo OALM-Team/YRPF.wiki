@@ -35,6 +35,8 @@ yrpf.AddImageResource(group, key, value)
 Example:
 yrpf.AddImageResource("worlditems", "605", "oalm/assets/605.png")
 yrpf.AddImageResource("job", "icon_bottlemaker", "oalm/test1.png")
+yrpf.AddImageResource("gamemap", "icon_glassmaker", "oalm/assets/icon_glassmaker.png")
+--yrpf.AddMapMarker("glassmaker", "icon_glassmaker", 0, 0)
 ```  
 
 Create a particle emitter
