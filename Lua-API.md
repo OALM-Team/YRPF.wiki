@@ -272,3 +272,15 @@ Get all items in the chest
 ```lua
 local items = yrpf.GetChestItems(chestId)
 ``` 
+
+## WUI
+Create a new WorldUI (WUI)
+Type available : **wProgressBar**
+```lua
+local wuID = yrpf.CreateWorldUI(x, y, z, 0, 0, 0, 150, 50, "wProgressBar")
+``` 
+
+Set the progress for a **wProgressBar**
+```lua
+yrpf.SetProgressWUI(wuID, progress)
+``` 
