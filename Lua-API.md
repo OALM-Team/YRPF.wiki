@@ -277,7 +277,7 @@ local items = yrpf.GetChestItems(chestId)
 Create a new WorldUI (WUI)
 Type available : **wProgressBar**
 ```lua
-local wuiID = yrpf.CreateWUI(x, y, z, 0, 0, 0, 150, 50, "wProgressBar")
+local wuiID = yrpf.CreateWUI(x, y, z, rx, ry, rz, width, height, type)
 ``` 
 
 Destroy WUI
