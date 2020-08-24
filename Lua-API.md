@@ -277,7 +277,7 @@ local items = yrpf.GetChestItems(chestId)
 
 ## WUI
 Create a new WorldUI (WUI)
-Type available : **wProgressBar**
+Type available : **wProgressBar**, **wImageContainer**
 ```lua
 local wuiID = yrpf.CreateWUI(x, y, z, rx, ry, rz, width, height, type)
 ``` 
@@ -290,4 +290,9 @@ yrpf.DestroyWUI(wuiID)
 Set the progress for a **wProgressBar**
 ```lua
 yrpf.SetProgressWUI(wuiID, progress)
+``` 
+
+Set the image url for a **wImageContainer**
+```lua
+yrpf.SetImageWUI(wuiID, imageUrl)
 ``` 
